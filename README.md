@@ -22,11 +22,58 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+canva.html
+```
+<html>
+    <head>
+        <title> smiley</title>
+    </head>
+<body>
 
+<canvas id="Canvas" width="600" height="500"
+style="background-color: rgb(255, 244, 170);">
+</canvas>
+
+<script>
+
+var c = document.getElementById("Canvas");
+var ctx = c.getContext("2d");
+
+ctx.beginPath();
+ctx.arc(300, 200, 150, 0, 2 * Math.PI);
+ctx.fillStyle = "pink";
+ctx.fill();
+ctx.stroke();
+
+
+ctx.beginPath();
+ctx.arc(250, 160, 15, 0, 2 * Math.PI);
+ctx.fillStyle = "black";
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(350, 160, 15, 0, 2 * Math.PI);
+ctx.fill();
+
+ctx.beginPath();
+ctx.arc(300, 220, 70, 0, Math.PI);
+ctx.strokeStyle = "red";
+ctx.lineWidth = 5;
+ctx.stroke();
+
+ctx.font = "30px Arial";
+ctx.fillStyle = "black";
+ctx.fillText("ELAKKYA SRI(26005879)", 140, 420);
+
+</script>
+
+</body>
+</html>
+```
 
 
 ## OUTPUT
-
+![alt text](image.png)
 
 
 ## RESULT
